@@ -18,4 +18,4 @@ I used Generative AI throughout these projects for different purposes, with one 
 **Project 6 Chapter 10:** Artificial Neural Networks<br>
 **Project 7 Chapter 16:** Natural Language Processing<br>
 ## Link to the Project Notebooks:<br> 
-[Link to Project on Google](https://drive.google.com/drive/folders/1sNfscddlvWVDMVB1SZk7PvLgKygrcfuT?usp=sharing )
+[Link to Project on Google](https://drive.google.com/drive/folders/1sNfscddlvWVDMVB1SZk7PvLgKygrcfuT?usp=sharing)
